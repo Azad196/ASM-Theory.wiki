@@ -2,47 +2,59 @@
 
 <img width="1137" height="732" alt="Screenshot 2026-02-14 142146" src="https://github.com/user-attachments/assets/7f46b637-3eae-4ec6-a157-cf5fbc27e954" />
 
-
 ## Check for Diskgroup which are mounted:
 
-<img width="1063" height="267" alt="image" src="https://github.com/user-attachments/assets/b3c13f3b-0ca3-48bd-b2f2-a285f7b981ba" />
+<img width="1064" height="267" alt="Screenshot 2026-02-14 142705" src="https://github.com/user-attachments/assets/93b49664-3eed-4ad8-a0f0-c033097f528b" />
+
 
 ## Check Status of Diskgroup:
 
-<img width="1598" height="192" alt="image" src="https://github.com/user-attachments/assets/d7d573fe-903b-46d6-8b05-26d67d7cd2bb" />
+<img width="1599" height="192" alt="Screenshot 2026-02-14 142805" src="https://github.com/user-attachments/assets/788ce105-547c-442b-ad97-fdc4af0a285a" />
+
 
 ## Disable Has/CRS Services:
 
-<img width="1043" height="82" alt="image" src="https://github.com/user-attachments/assets/fd4c8085-78e1-4b69-92dd-b0c62c7f8204" />
+<img width="1044" height="82" alt="Screenshot 2026-02-14 142920" src="https://github.com/user-attachments/assets/5ef8f837-7fbc-4ec6-8d3a-0528d4b98c3d" />
+
 
 ## Unmount the Diskgroup which you want to rename it:
 
-<img width="1092" height="127" alt="image" src="https://github.com/user-attachments/assets/a578d8a2-cb90-47d2-8128-f91efd97b4f9" />
+<img width="1093" height="127" alt="Screenshot 2026-02-14 143050" src="https://github.com/user-attachments/assets/9a628583-ca8a-4190-8337-7b9f9ad70da1" />
+
 
 ## Check for Diskgroup Status (Offline):
 
-<img width="1063" height="266" alt="image" src="https://github.com/user-attachments/assets/3b3c09ea-fcb5-4586-b2bd-1e0654488428" />
+<img width="1064" height="266" alt="Screenshot 2026-02-14 143155" src="https://github.com/user-attachments/assets/f2ca633d-607c-4a94-aa82-1819a1414f86" />
+
 
 ## Rename the Diskgroup (From DATA to DGDATA):
 
-<img width="1252" height="666" alt="image" src="https://github.com/user-attachments/assets/ad190b34-e83e-4f5a-ac21-eba261e5f29a" />
+<img width="1252" height="666" alt="Screenshot 2026-02-14 144304" src="https://github.com/user-attachments/assets/c60666a0-cb34-4008-8042-d963b52cf203" />
+
 
 ## Once Rename is completed, mount the Diskgroup & Check the services (Online):
 
-<img width="1073" height="332" alt="image" src="https://github.com/user-attachments/assets/f9c137a1-be69-4978-99ae-721eb86ef52e" />
+<img width="1074" height="332" alt="Screenshot 2026-02-14 144439" src="https://github.com/user-attachments/assets/d921d22f-1c04-443a-9d38-310461226e4e" />
+
 
 ## Remove the old diskgroup:
 
-<img width="1018" height="112" alt="image" src="https://github.com/user-attachments/assets/fc42539c-9d5e-4e9a-b0fd-27824b88c75c" />
+<img width="1019" height="113" alt="Screenshot 2026-02-14 144941" src="https://github.com/user-attachments/assets/6058272b-b34a-4a2a-96cb-def16f465565" />
 
-<img width="966" height="362" alt="image" src="https://github.com/user-attachments/assets/12fc6bed-124a-444d-a20d-6875bbbbf43e" />
 
-<img width="992" height="26" alt="image" src="https://github.com/user-attachments/assets/5e7bca03-7f70-4fbb-abd0-88596f0bf056" />
+<img width="966" height="362" alt="Screenshot 2026-02-14 145006" src="https://github.com/user-attachments/assets/097d4835-5147-4ca9-a6a5-837f0f5ea196" />
 
-<img width="941" height="360" alt="image" src="https://github.com/user-attachments/assets/dc39dde5-4e45-4f10-a3a9-17c0250951bc" />
 
-<img width="1005" height="25" alt="image" src="https://github.com/user-attachments/assets/cc009382-18b9-41af-9186-017a65d84e7a" />
+<img width="993" height="26" alt="Screenshot 2026-02-14 145026" src="https://github.com/user-attachments/assets/e3c4168c-0313-4cbb-ac32-4f783a4ff5b0" />
+
+
+<img width="941" height="360" alt="Screenshot 2026-02-14 145048" src="https://github.com/user-attachments/assets/94a22503-9433-42b2-a8ab-a9ecf9e0de89" />
+
+
+<img width="1005" height="25" alt="Screenshot 2026-02-14 145109" src="https://github.com/user-attachments/assets/e19ed5c3-67cb-4082-9ff5-a0bec3dfdf65" />
+
 
 ### To Verify,
 
-<img width="1027" height="265" alt="image" src="https://github.com/user-attachments/assets/e8ea42aa-2956-4f93-9e82-410e705e2aa8" />
+<img width="1027" height="265" alt="Screenshot 2026-02-14 145134" src="https://github.com/user-attachments/assets/53c0fce0-ac57-4173-af9b-02d313f5f62f" />
+
