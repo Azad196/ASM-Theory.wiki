@@ -1,6 +1,7 @@
 ## Check the cluster Services:
 
-<img width="1137" height="732" alt="image" src="https://github.com/user-attachments/assets/ce478b0d-88f9-4a80-b2d3-32dcb8c773e7" />
+<img width="1137" height="732" alt="Screenshot 2026-02-14 142146" src="https://github.com/user-attachments/assets/7f46b637-3eae-4ec6-a157-cf5fbc27e954" />
+
 
 ## Check for Diskgroup which are mounted:
 
