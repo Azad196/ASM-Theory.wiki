@@ -2,7 +2,8 @@
 
 ### On Linux, the ASM processes can be listed using the following command:
 
-<img width="967" height="517" alt="image" src="https://github.com/user-attachments/assets/b96de799-7f50-4e43-a587-4fdb2287f0c7" />
+<img width="968" height="517" alt="Screenshot 2026-02-14 145436" src="https://github.com/user-attachments/assets/aa6a5851-a9a8-4b56-8e7f-1aae51653d4d" />
+
 
 ### Some of the more important ASM background processes:
 ### ARBx These are the slave processes that do the rebalance activity (where x is a number).
